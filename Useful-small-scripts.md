@@ -28,7 +28,6 @@ if(count > 0) bulk.execute();```
 Based on https://stackoverflow.com/questions/33744093/update-document-using-the-result-of-concatenated-fields/33745359#33745359
 
 Display schema mongo
-```
-function printSchema(obj) { for (var key in obj) { print(key); } }
-printSchema(db.posts.find({_id: 'bzu88GRy2jjxCQDC9'})[0])
-```
+
+```function printSchema(obj) { for (var key in obj) { print(key); } }
+printSchema(db.posts.find({_id: 'bzu88GRy2jjxCQDC9'})[0])```
