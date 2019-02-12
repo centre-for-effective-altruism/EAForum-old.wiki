@@ -35,3 +35,9 @@ Display schema mongo
 function printSchema(obj) { for (var key in obj) { print(key); } }
 printSchema(db.posts.find({_id: 'bzu88GRy2jjxCQDC9'})[0])
 ```
+
+*Object for making post queries readable*
+
+```
+{"legacyData.article": 0, htmlBody: 0, body: 0, content: 0}
+```
